@@ -28,7 +28,7 @@
   "variedade": "Longa Vida/Débora Extra",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -44,7 +44,7 @@
   "variedade": "Agatha Primeira",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -60,7 +60,7 @@
   "variedade": "Amarela Mineira",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -76,7 +76,7 @@
   "variedade": "Extra",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -92,7 +92,7 @@
   "variedade": "Crespa Extra / 18-24 UN",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -108,7 +108,7 @@
   "variedade": "Nanica-Extra",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -124,7 +124,7 @@
   "variedade": "Extra",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -140,7 +140,7 @@
   "variedade": "Formosa-Extra",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -156,7 +156,7 @@
   "variedade": "Longa Vida/Extra A",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -172,7 +172,7 @@
   "variedade": "Agatha Primeira",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -188,7 +188,7 @@
   "variedade": "Amarela Mineira",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -204,7 +204,7 @@
   "variedade": "Extra A",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -220,7 +220,7 @@
   "variedade": "Crespa Primeira / Dz",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -236,7 +236,7 @@
   "variedade": "Nanica Climatizada 1ª",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -252,7 +252,7 @@
   "variedade": "Extra",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -268,7 +268,7 @@
   "variedade": "Formosa Extra",
   "classificacao": null,
   "repeticoes": 7,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -1004,7 +1004,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1020,7 +1020,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1036,7 +1036,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1052,7 +1052,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1068,7 +1068,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1084,7 +1084,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1100,7 +1100,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 4,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1116,7 +1116,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1132,7 +1132,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1148,7 +1148,7 @@
   "variedade": null,
   "classificacao": "Extra AA",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1164,7 +1164,7 @@
   "variedade": null,
   "classificacao": "Especial",
   "repeticoes": 4,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1180,7 +1180,7 @@
   "variedade": null,
   "classificacao": "Sc 20 kg",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1196,7 +1196,7 @@
   "variedade": null,
   "classificacao": "Cx 20 kg",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1212,7 +1212,7 @@
   "variedade": null,
   "classificacao": "Extra",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1228,7 +1228,7 @@
   "variedade": null,
   "classificacao": "Extra",
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1244,7 +1244,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1260,7 +1260,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 7,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1276,7 +1276,7 @@
   "variedade": null,
   "classificacao": "Extra A",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -1292,7 +1292,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1308,7 +1308,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1324,7 +1324,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1340,7 +1340,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1356,7 +1356,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1372,7 +1372,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1388,7 +1388,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1404,7 +1404,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1420,7 +1420,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1436,7 +1436,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1444,8 +1444,8 @@
   "id": "sc",
   "produto": "tomate",
   "serie": "ceasa-sc-sao-jose-tomate-longa-vida-extra-a-convencional-caixa-20-kg-nacional",
-  "data": "2026-11-30",
-  "comum": 190.0,
+  "data": "2026-12-01",
+  "comum": 180.0,
   "min": 230.0,
   "max": 240.0,
   "embalagem": "Caixa 20 kg",
@@ -1460,7 +1460,7 @@
   "id": "sc",
   "produto": "batata",
   "serie": "ceasa-sc-sao-jose-batata-inglesa-comum-especial-lavada-convencional-saco-25-kg-nacional",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 140.0,
   "min": 100.0,
   "max": 130.0,
@@ -1476,7 +1476,7 @@
   "id": "sc",
   "produto": "cebola",
   "serie": "ceasa-sc-sao-jose-cebola-pera-convencional-saco-20-kg-importado",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 150.0,
   "min": 110.0,
   "max": 135.0,
@@ -1492,7 +1492,7 @@
   "id": "sc",
   "produto": "cenoura",
   "serie": "ceasa-sc-sao-jose-cenoura-comum-convencional-caixa-20-kg-nacional",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 55.0,
   "min": 55.0,
   "max": 65.0,
@@ -1508,7 +1508,7 @@
   "id": "sc",
   "produto": "alface",
   "serie": "ceasa-sc-sao-jose-alface-crespa-convencional-unidade-0-3-kg-nacional",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 1.8,
   "min": 1.5,
   "max": 2.0,
@@ -1524,7 +1524,7 @@
   "id": "sc",
   "produto": "banana",
   "serie": "ceasa-sc-sao-jose-banana-caturra-convencional-caixa-20-kg-nacional",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 50.0,
   "min": 45.0,
   "max": 60.0,
@@ -1540,7 +1540,7 @@
   "id": "sc",
   "produto": "limao",
   "serie": "ceasa-sc-sao-jose-limao-thaiti-convencional-caixa-20-kg-nacional",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 115.0,
   "min": 200.0,
   "max": 220.0,
@@ -1556,7 +1556,7 @@
   "id": "sc",
   "produto": "mamao",
   "serie": "ceasa-sc-sao-jose-mamao-formosa-convencional-caixa-12-kg-nacional",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 90.0,
   "min": 96.0,
   "max": 100.0,
@@ -1572,8 +1572,8 @@
   "id": "sc",
   "produto": "pimentao",
   "serie": "ceasa-sc-sao-jose-pimentao-verde-extra-a-convencional-caixa-10-kg-nacional",
-  "data": "2026-11-30",
-  "comum": 70.0,
+  "data": "2026-12-01",
+  "comum": 60.0,
   "min": 50.0,
   "max": 70.0,
   "embalagem": "Caixa 10 kg",
@@ -1876,8 +1876,8 @@
   "id": "vitoria",
   "produto": "tomate",
   "serie": "ceasa-es-vitoria-grande-vitoria-tomate-longa-vida-extra-a-kg",
-  "data": "2026-11-30",
-  "comum": 5.93,
+  "data": "2026-12-01",
+  "comum": 5.3,
   "min": 8.0,
   "max": 9.67,
   "embalagem": "KG",
@@ -1892,7 +1892,7 @@
   "id": "vitoria",
   "produto": "batata",
   "serie": "ceasa-es-vitoria-grande-vitoria-batata-lisa-agatha-esp-kg",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 5.95,
   "min": 4.22,
   "max": 4.73,
@@ -1908,8 +1908,8 @@
   "id": "vitoria",
   "produto": "cebola",
   "serie": "ceasa-es-vitoria-grande-vitoria-cebola-amarela-c2-kg",
-  "data": "2026-11-30",
-  "comum": 7.33,
+  "data": "2026-12-01",
+  "comum": 7.16,
   "min": 6.18,
   "max": 6.39,
   "embalagem": "KG",
@@ -1924,8 +1924,8 @@
   "id": "vitoria",
   "produto": "cenoura",
   "serie": "ceasa-es-vitoria-grande-vitoria-cenoura-extra-a-kg",
-  "data": "2026-11-30",
-  "comum": 3.83,
+  "data": "2026-12-01",
+  "comum": 4.33,
   "min": 3.28,
   "max": 3.44,
   "embalagem": "KG",
@@ -1940,8 +1940,8 @@
   "id": "vitoria",
   "produto": "alface",
   "serie": "ceasa-es-vitoria-grande-vitoria-alface-crespa-kg",
-  "data": "2026-11-30",
-  "comum": 5.0,
+  "data": "2026-12-01",
+  "comum": 4.17,
   "min": 5.0,
   "max": 5.0,
   "embalagem": "KG",
@@ -1956,8 +1956,8 @@
   "id": "vitoria",
   "produto": "banana",
   "serie": "ceasa-es-vitoria-grande-vitoria-banana-prata-clim-ext-kg",
-  "data": "2026-11-30",
-  "comum": 4.5,
+  "data": "2026-12-01",
+  "comum": 5.17,
   "min": 4.56,
   "max": 4.72,
   "embalagem": "KG",
@@ -1972,7 +1972,7 @@
   "id": "vitoria",
   "produto": "limao",
   "serie": "ceasa-es-vitoria-grande-vitoria-limao-tahiti-t-256-324-kg",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 6.67,
   "min": 10.0,
   "max": 10.42,
@@ -1988,8 +1988,8 @@
   "id": "vitoria",
   "produto": "mamao",
   "serie": "ceasa-es-vitoria-grande-vitoria-mamao-formosa-kg",
-  "data": "2026-11-30",
-  "comum": 5.5,
+  "data": "2026-12-01",
+  "comum": 5.38,
   "min": 5.5,
   "max": 5.5,
   "embalagem": "KG",
@@ -2004,8 +2004,8 @@
   "id": "vitoria",
   "produto": "pimentao",
   "serie": "ceasa-es-vitoria-grande-vitoria-pimentao-verde-extra-a-kg",
-  "data": "2026-11-30",
-  "comum": 5.14,
+  "data": "2026-12-01",
+  "comum": 3.89,
   "min": 4.86,
   "max": 5.42,
   "embalagem": "KG",
@@ -2023,7 +2023,7 @@
   "data": "2026-11-30",
   "comum": 40.0,
   "max": 40.0,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -2034,7 +2034,7 @@
   "data": "2026-11-30",
   "comum": 10.0,
   "max": 40.0,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -2045,7 +2045,7 @@
   "data": "2026-11-30",
   "comum": 20.0,
   "max": 80.0,
-  "st": false,
+  "st": true,
   "dias": 3
  }
 ]
