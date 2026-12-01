@@ -4,7 +4,7 @@
   "id": "recife",
   "produto": "pimentao",
   "serie": "ceasa-pe-recife-pimentao-verde-primeira-cx-13a14-pe-pb",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 80.0,
   "min": 80.0,
   "max": 100.0,
@@ -276,7 +276,7 @@
   "id": "cwb",
   "produto": "tomate",
   "serie": "ceasa-pr-curitiba-tomate-longa-vida-extra-a-cx-20-kg-pr-sp-go",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 200.0,
   "min": 250.0,
   "max": 260.0,
@@ -292,7 +292,7 @@
   "id": "cwb",
   "produto": "batata",
   "serie": "ceasa-pr-curitiba-batata-comum-especial-sc-25kg-pr",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 130.0,
   "min": 90.0,
   "max": 100.0,
@@ -308,8 +308,8 @@
   "id": "cwb",
   "produto": "cebola",
   "serie": "ceasa-pr-curitiba-cebola-pera-nacional-sc-20kg-pr-mg-sp",
-  "data": "2026-11-30",
-  "comum": 150.0,
+  "data": "2026-12-01",
+  "comum": 130.0,
   "min": 140.0,
   "max": 145.0,
   "embalagem": "sc 20kg",
@@ -324,7 +324,7 @@
   "id": "cwb",
   "produto": "cenoura",
   "serie": "ceasa-pr-curitiba-cenoura-comum-extra-a-cx-20-kg-pr-sc",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 30.0,
   "min": 35.0,
   "max": 40.0,
@@ -340,7 +340,7 @@
   "id": "cwb",
   "produto": "alface",
   "serie": "ceasa-pr-curitiba-alface-crespa-grande-cx-07kg-pr",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 25.0,
   "min": 30.0,
   "max": 35.0,
@@ -356,7 +356,7 @@
   "id": "cwb",
   "produto": "banana",
   "serie": "ceasa-pr-curitiba-banana-prata-cx-20-kg-pr",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 70.0,
   "min": 75.0,
   "max": 80.0,
@@ -372,7 +372,7 @@
   "id": "cwb",
   "produto": "limao",
   "serie": "ceasa-pr-curitiba-limao-tahiti-graudo-cx-23-kg-pr",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 120.0,
   "min": 220.0,
   "max": 230.0,
@@ -388,7 +388,7 @@
   "id": "cwb",
   "produto": "mamao",
   "serie": "ceasa-pr-curitiba-mamao-formosa-maduro-cx-15kg-pr",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 90.0,
   "min": 90.0,
   "max": 100.0,
@@ -404,7 +404,7 @@
   "id": "cwb",
   "produto": "pimentao",
   "serie": "ceasa-pr-curitiba-pimentao-verde-extra-a-cx-12kg-pr-sp",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 80.0,
   "min": 65.0,
   "max": 70.0,
@@ -428,7 +428,7 @@
   "variedade": "LONGA VIDA",
   "classificacao": "EXTRA AA",
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 6
  },
  {
@@ -444,7 +444,7 @@
   "variedade": "COMUM",
   "classificacao": "ESPECIAL",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -460,7 +460,7 @@
   "variedade": "BRANCA",
   "classificacao": "NACIONAL",
   "repeticoes": 11,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -476,7 +476,7 @@
   "variedade": "COMUM",
   "classificacao": "EXTRA A",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -492,7 +492,7 @@
   "variedade": "CRESPA",
   "classificacao": "GRANDE",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -508,7 +508,7 @@
   "variedade": "PRATA",
   "classificacao": null,
   "repeticoes": 11,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -524,7 +524,7 @@
   "variedade": "TAHITI",
   "classificacao": "GRAUDO",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -540,7 +540,7 @@
   "variedade": "FORMOSA",
   "classificacao": "MADURO",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -556,7 +556,7 @@
   "variedade": "VERDE",
   "classificacao": "EXTRA A",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -564,7 +564,7 @@
   "id": "maringa",
   "produto": "tomate",
   "serie": "ceasa-pr-maringa-tomate-longa-vida-extra-aa-cx-20-kg-pr-sp",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 218.0,
   "min": 255.0,
   "max": 272.0,
@@ -580,7 +580,7 @@
   "id": "maringa",
   "produto": "batata",
   "serie": "ceasa-pr-maringa-batata-comum-especial-sc-25kg-pr-rs",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": null,
   "min": 110.0,
   "max": 115.0,
@@ -596,7 +596,7 @@
   "id": "maringa",
   "produto": "cebola",
   "serie": "ceasa-pr-maringa-cebola-branca-nacional-sc-20kg-sp-arg",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 200.0,
   "min": 200.0,
   "max": 205.0,
@@ -612,7 +612,7 @@
   "id": "maringa",
   "produto": "cenoura",
   "serie": "ceasa-pr-maringa-cenoura-comum-extra-a-cx-20-kg-pr",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 35.0,
   "min": 35.0,
   "max": 40.0,
@@ -628,7 +628,7 @@
   "id": "maringa",
   "produto": "alface",
   "serie": "ceasa-pr-maringa-alface-crespa-medio-cx-06kg-pr-sc",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 46.0,
   "min": 46.0,
   "max": 50.0,
@@ -644,7 +644,7 @@
   "id": "maringa",
   "produto": "banana",
   "serie": "ceasa-pr-maringa-banana-prata-cx-20-kg-sc-mg",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 90.0,
   "min": 90.0,
   "max": 100.0,
@@ -660,7 +660,7 @@
   "id": "maringa",
   "produto": "limao",
   "serie": "ceasa-pr-maringa-limao-tahiti-graudo-cx-23-kg-sp",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": null,
   "min": 200.0,
   "max": 210.0,
@@ -676,7 +676,7 @@
   "id": "maringa",
   "produto": "mamao",
   "serie": "ceasa-pr-maringa-mamao-formosa-maduro-cx-15kg-es-sp",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 85.0,
   "min": 110.0,
   "max": 115.0,
@@ -692,7 +692,7 @@
   "id": "maringa",
   "produto": "pimentao",
   "serie": "ceasa-pr-maringa-pimentao-verde-extra-a-cx-12kg-pr",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "comum": 55.0,
   "min": 50.0,
   "max": 55.0,
@@ -716,7 +716,7 @@
   "variedade": "LONGA VIDA",
   "classificacao": "EXTRA A",
   "repeticoes": 4,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -732,7 +732,7 @@
   "variedade": "COMUM",
   "classificacao": "ESPECIAL",
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -748,7 +748,7 @@
   "variedade": "PERA",
   "classificacao": "NACIONAL",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -764,7 +764,7 @@
   "variedade": "COMUM",
   "classificacao": "EXTRA AA",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -780,7 +780,7 @@
   "variedade": "CRESPA",
   "classificacao": "MEDIO",
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -796,7 +796,7 @@
   "variedade": "PRATA",
   "classificacao": null,
   "repeticoes": 6,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -812,7 +812,7 @@
   "variedade": "TAHITI",
   "classificacao": "MEDIO",
   "repeticoes": 7,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -828,7 +828,7 @@
   "variedade": "FORMOSA",
   "classificacao": "MADURO",
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -844,7 +844,7 @@
   "variedade": "VERDE",
   "classificacao": "EXTRA AA",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1596,7 +1596,7 @@
   "variedade": "EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1612,7 +1612,7 @@
   "variedade": "EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1628,7 +1628,7 @@
   "variedade": "NACIONAL",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1644,7 +1644,7 @@
   "variedade": "EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1660,7 +1660,7 @@
   "variedade": "LISA/CRESPA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1676,7 +1676,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1692,7 +1692,7 @@
   "variedade": "TAHITI GRAÚDO/EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1708,7 +1708,7 @@
   "variedade": "FORMOSA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1724,7 +1724,7 @@
   "variedade": "EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1740,7 +1740,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1756,7 +1756,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1772,7 +1772,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1788,7 +1788,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1804,7 +1804,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1820,7 +1820,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1836,7 +1836,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1852,7 +1852,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1868,7 +1868,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
