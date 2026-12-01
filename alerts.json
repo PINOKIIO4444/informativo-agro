@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "updated": "01/12/2026 20:05",
+ "updated": "01/12/2026 20:15",
  "alerts": [
   {
    "key": "leite_es",
@@ -91,6 +91,83 @@
    "freq": "mensal"
   },
   {
+   "key": "milho_deral_campo_mourao",
+   "name": "Milho",
+   "sub": "Campo Mourão (PR)",
+   "value": 53.0,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -3.64,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
+   "key": "milho_deral_cascavel",
+   "name": "Milho",
+   "sub": "Cascavel (PR)",
+   "value": 53.0,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -3.64,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
+   "key": "milho_deral_irati",
+   "name": "Milho",
+   "sub": "Irati (PR)",
+   "value": 53.0,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -3.64,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
+   "key": "milho_deral_toledo",
+   "name": "Milho",
+   "sub": "Toledo (PR)",
+   "value": 53.0,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -3.64,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
+   "key": "milho_deral_umuarama",
+   "name": "Milho",
+   "sub": "Umuarama (PR)",
+   "value": 53.0,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -3.64,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
+   "key": "milho_deral_pitanga",
+   "name": "Milho",
+   "sub": "Pitanga (PR)",
+   "value": 53.7,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -3.59,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
+   "key": "milho_deral_guarapuava",
+   "name": "Milho",
+   "sub": "Guarapuava (PR)",
+   "value": 54.3,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -3.55,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
    "key": "leite_sp",
    "name": "Leite ao produtor",
    "sub": "São Paulo",
@@ -113,6 +190,28 @@
    "freq": "mensal"
   },
   {
+   "key": "milho_deral_ivaipora",
+   "name": "Milho",
+   "sub": "Ivaiporã (PR)",
+   "value": 53.4,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -2.91,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
+   "key": "soja_deral_irati",
+   "name": "Soja",
+   "sub": "Irati (PR)",
+   "value": 144.0,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -2.7,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
    "key": "soja_ba_balcao",
    "name": "Soja",
    "sub": "Oeste da Bahia · balcão",
@@ -120,6 +219,17 @@
    "unit": "R$/sc 60 kg",
    "dec": 2,
    "chg_pct": 2.38,
+   "date": "2026-12-01",
+   "freq": "diária"
+  },
+  {
+   "key": "milho_deral_pr",
+   "name": "Milho",
+   "sub": "Paraná · DERAL",
+   "value": 54.05,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -2.37,
    "date": "2026-12-01",
    "freq": "diária"
   },
