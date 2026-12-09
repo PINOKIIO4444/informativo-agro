@@ -1284,8 +1284,8 @@
   "id": "go",
   "produto": "tomate",
   "serie": "ceasa-go-goiania-tomate-longa-vida-1-cx-22-00-kg-cod64",
-  "data": "2026-11-30",
-  "comum": 280.0,
+  "data": "2026-12-08",
+  "comum": 230.0,
   "min": 260.0,
   "max": 280.0,
   "embalagem": "CX 22,00 kg",
@@ -1300,7 +1300,7 @@
   "id": "go",
   "produto": "batata",
   "serie": "ceasa-go-goiania-batata-lisa-achati-binj-1-sc-50-00-kg-cod76",
-  "data": "2026-11-30",
+  "data": "2026-12-08",
   "comum": null,
   "min": 90.0,
   "max": 105.0,
@@ -1316,8 +1316,8 @@
   "id": "go",
   "produto": "batata",
   "serie": "ceasa-go-goiania-batata-lisa-achati-binj-1-sc-25-00-kg-cod76",
-  "data": "2026-11-30",
-  "comum": 140.0,
+  "data": "2026-12-08",
+  "comum": 150.0,
   "min": 130.0,
   "max": 160.0,
   "embalagem": "SC 25,00 kg",
@@ -1332,8 +1332,8 @@
   "id": "go",
   "produto": "cebola",
   "serie": "ceasa-go-goiania-cebola-nacional-1-sc-20-00-kg-cod83",
-  "data": "2026-11-30",
-  "comum": 170.0,
+  "data": "2026-12-08",
+  "comum": 150.0,
   "min": 140.0,
   "max": 180.0,
   "embalagem": "SC 20,00 kg",
@@ -1348,8 +1348,8 @@
   "id": "go",
   "produto": "cenoura",
   "serie": "ceasa-go-goiania-cenoura-1-cx-21-00-kg-cod84",
-  "data": "2026-11-30",
-  "comum": 50.0,
+  "data": "2026-12-08",
+  "comum": 60.0,
   "min": 35.0,
   "max": 50.0,
   "embalagem": "CX 21,00 kg",
@@ -1364,8 +1364,8 @@
   "id": "go",
   "produto": "alface",
   "serie": "ceasa-go-goiania-alface-crespa-1-1-00-kg-cod415",
-  "data": "2026-11-30",
-  "comum": 8.0,
+  "data": "2026-12-08",
+  "comum": 9.0,
   "min": 7.0,
   "max": 9.0,
   "embalagem": "1,00 kg",
@@ -1380,7 +1380,7 @@
   "id": "go",
   "produto": "banana",
   "serie": "ceasa-go-goiania-banana-prata-1-cx-15-00-kg-cod107",
-  "data": "2026-11-30",
+  "data": "2026-12-08",
   "comum": 55.0,
   "min": 45.0,
   "max": 55.0,
@@ -1396,8 +1396,8 @@
   "id": "go",
   "produto": "limao",
   "serie": "ceasa-go-goiania-limao-taiti-go-1-sc-20-00-kg-cod137",
-  "data": "2026-11-30",
-  "comum": 70.0,
+  "data": "2026-12-08",
+  "comum": 60.0,
   "min": 100.0,
   "max": 130.0,
   "embalagem": "SC 20,00 kg",
@@ -1412,7 +1412,7 @@
   "id": "go",
   "produto": "mamao",
   "serie": "ceasa-go-goiania-mamao-formosa-1-cx-20-00-kg-cod146",
-  "data": "2026-11-30",
+  "data": "2026-12-08",
   "comum": 80.0,
   "min": 90.0,
   "max": 100.0,
@@ -1428,8 +1428,8 @@
   "id": "go",
   "produto": "pimentao",
   "serie": "ceasa-go-goiania-pimentao-1-cx-10-00-kg-cod60",
-  "data": "2026-11-30",
-  "comum": 50.0,
+  "data": "2026-12-08",
+  "comum": 60.0,
   "min": 50.0,
   "max": 80.0,
   "embalagem": "CX 10,00 kg",
@@ -1884,7 +1884,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1900,7 +1900,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1916,7 +1916,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1932,7 +1932,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1948,7 +1948,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1964,7 +1964,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1980,7 +1980,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1996,7 +1996,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -2012,7 +2012,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -2042,7 +2042,7 @@
   "id": "go",
   "produto": "revisao",
   "serie": "ceasa-go-goiania-pimenta-malagueta-1-kg-1-00-kg-cod59",
-  "data": "2026-11-30",
+  "data": "2026-12-08",
   "comum": 20.0,
   "max": 80.0,
   "st": true,
