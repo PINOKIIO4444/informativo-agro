@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-09",
- "updated": "09/12/2026 20:00",
+ "updated": "09/12/2026 20:30",
  "alerts": [
   {
    "key": "cg_banana_nanica",
@@ -45,6 +45,17 @@
    "unit": "centavos de US$/lb",
    "dec": 2,
    "chg_pct": 4.55,
+   "date": "2026-12-09",
+   "freq": "diária"
+  },
+  {
+   "key": "mandioca_deral_umuarama",
+   "name": "Mandioca (raiz)",
+   "sub": "Umuarama (PR)",
+   "value": 667.0,
+   "unit": "R$/t",
+   "dec": 2,
+   "chg_pct": 2.68,
    "date": "2026-12-09",
    "freq": "diária"
   },
