@@ -1,0 +1,247 @@
+{
+  "v": 1,
+  "slug": "2026-12-12-balanco-semanal-soja-arabica-boi-conilon",
+  "titulo": "Soja e café arábica fecham a semana em alta com câmbio; milho, boi e conilon recuam",
+  "subtitulo": "Entre 4 e 11 de dezembro, dólar PTAX subiu 0,83% e deu suporte à soja e ao açúcar, enquanto boi gordo e café conilon devolveram parte dos ganhos",
+  "resumo": "No fechamento de sexta-feira (11/12), a soja em Paranaguá acumulou alta semanal de 0,70% e o café arábica avançou 2,45%, apoiados pelo dólar PTAX a R$ 5,7407. Milho (-1,29%), boi gordo (-0,63%) e conilon (-6,42%) encerraram a semana em baixa.",
+  "categoria": "macro",
+  "tags": [
+    "balanco-semanal",
+    "soja",
+    "milho",
+    "boi-gordo",
+    "cafe",
+    "dolar"
+  ],
+  "autor": "Redação AgroN",
+  "publicado_em": "2026-12-12T20:16-03:00",
+  "atualizado_em": null,
+  "data_ref_dados": "2026-12-11",
+  "tempo_leitura_min": 4,
+  "chaves_dados": [
+    "soja",
+    "milho",
+    "boi",
+    "cafe_arabica",
+    "cafe_conilon",
+    "acucar",
+    "etanol_hid",
+    "usd",
+    "cbot_soja",
+    "cbot_milho"
+  ],
+  "pontos_chave": [
+    "Soja CEPEA (Paranaguá) fechou em R$ 166,59/sc em 11/12 (-0,44% no dia, mas +0,70% na semana), sustentada pelo dólar PTAX a R$ 5,7407 (+0,83% na semana).",
+    "Boi gordo CEPEA (SP) cedeu 0,63% na semana, para R$ 395,00/@, mesmo com a China habilitando sete novos frigoríficos brasileiros de carnes em 11/12.",
+    "No café, os mercados divergiram: o arábica subiu 2,45% na semana (R$ 1.656,52/sc), enquanto o conilon recuou 6,42% (R$ 815,59/sc)."
+  ],
+  "corpo": [
+    {
+      "tipo": "p",
+      "texto": "A semana encerrada em sexta-feira (11/12/2026) terminou com sinais mistos nas principais cotações do agronegócio brasileiro. Apesar da realização diária na sexta-feira em boa parte dos indicadores físicos, a valorização do dólar PTAX de venda — que fechou a R$ 5,7407 (+0,11% no dia e +0,83% sobre os R$ 5,6934 de 04/12, segundo o Banco Central) — ajudou a sustentar o balanço semanal da soja, do açúcar cristal e do café arábica."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Grãos: soja sustenta ganho semanal e milho acompanha pressão de Chicago"
+    },
+    {
+      "tipo": "p",
+      "texto": "No mercado de soja, o indicador CEPEA/ESALQ em Paranaguá (PR) encerrou 11/12 em R$ 166,59/sc de 60 kg. O valor recuou 0,44% frente à quinta-feira (R$ 167,33 em 10/12), mas garantiu alta de 0,70% na comparação semanal com 04/12 (R$ 165,44). Em Chicago (CBOT/CME), o contrato janeiro/27 fechou em US$ 12,6425/bushel (-0,61% no dia e +0,50% na semana). Na contramão do grão, o óleo de soja na CBOT (jan/27) caiu 2,81% na sexta e acumulou baixa semanal de 4,56%, a US$ 0,5667/libra-peso."
+    },
+    {
+      "tipo": "p",
+      "texto": "No campo fundamental, o Departamento de Agricultura dos Estados Unidos (USDA) manteve a projeção da safra brasileira de soja 2026/27 em 186 milhões de toneladas, enquanto as vendas antecipadas alcançam 40,3% da produção estimada, segundo reportagem do Canal Rural publicada em 12/12."
+    },
+    {
+      "tipo": "p",
+      "texto": "O milho teve desempenho mais fraco ao longo dos cinco pregões. O indicador CEPEA/ESALQ em Campinas (SP) fechou em R$ 66,36/sc de 60 kg em 11/12 (-0,09% no dia e -1,29% na semana frente a R$ 67,23 em 04/12). Em Chicago, o vencimento março/27 recuou 0,56% na sexta e 3,53% no acumulado da semana, encerrando em US$ 4,44/bushel."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Pecuária: arroba recua no curto prazo, mas China amplia habilitações"
+    },
+    {
+      "tipo": "p",
+      "texto": "O boi gordo CEPEA/ESALQ em São Paulo fechou 11/12 em R$ 395,00/@, com queda de 0,34% no dia (ante R$ 396,35 em 10/12) e baixa semanal de 0,63% frente aos R$ 397,50 de 04/12. Na B3, o contrato futuro de janeiro/27 terminou a sexta-feira em R$ 400,05/@ (-0,07% no dia e -0,36% na semana). De acordo com o Globo Rural (12/12), o ritmo mais lento nas vendas de carne bovina e a oferta maior de animais pressionaram as cotações após os recordes do fim de novembro."
+    },
+    {
+      "tipo": "p",
+      "texto": "O Indicador AgroN do boi gordo — que reúne referências públicas de cinco estados — encerrou 11/12 em R$ 385,96/@ (-0,29% frente a R$ 387,10 em 10/12), composto por Paraná (R$ 399,47/@, DERAL/PR, 11/12), São Paulo (R$ 395,00/@, CEPEA/ESALQ, 11/12), Espírito Santo (R$ 384,84/@, Incaper, 10/12), Mato Grosso do Sul (R$ 378,56/@, Famasul/DETEC, 11/12) e Mato Grosso (R$ 371,92/@, IMEA, 10/12)."
+    },
+    {
+      "tipo": "p",
+      "texto": "Pelo lado externo, a Administração Geral de Aduanas da China (GACC) habilitou na sexta-feira (11/12) mais sete plantas brasileiras para exportação de carnes — três de carne bovina, três de aves e uma de suínos — elevando para 72 o total de frigoríficos brasileiros aptos a embarcar carne bovina ao mercado chinês, segundo o Globo Rural (12/12) e o Estadão Agro (11/12). Nas demais proteínas, o frango congelado CEPEA (SP) ficou estável na sexta a R$ 8,21/kg (+0,24% na semana), enquanto o suíno vivo CEPEA (SP, posto) subiu 0,39% no dia, a R$ 5,21/kg, mas acumulou queda de 1,70% frente aos R$ 5,30 de 04/12."
+    },
+    {
+      "tipo": "h2",
+      "texto": "Café e sucroenergético: divergência no café e alta no açúcar e no hidratado"
+    },
+    {
+      "tipo": "p",
+      "texto": "O destaque negativo da semana ficou com o café conilon: o indicador CEPEA/ESALQ caiu 1,43% na sexta-feira e acumulou recuo de 6,42% desde 04/12 (R$ 871,58), fechando em R$ 815,59/sc de 60 kg em 11/12. Em movimento oposto, o café arábica CEPEA/ESALQ devolveu 0,68% na sexta, mas sustentou alta semanal de 2,45%, encerrando em R$ 1.656,52/sc (ante R$ 1.616,84 em 04/12)."
+    },
+    {
+      "tipo": "p",
+      "texto": "No setor sucroenergético, o açúcar cristal CEPEA/ESALQ em São Paulo avançou 0,32% na sexta e 0,99% na semana, para R$ 135,46/sc de 50 kg. Nos indicadores semanais de etanol das usinas paulistas divulgados pelo CEPEA/ESALQ em 11/12, o hidratado subiu 0,57%, para R$ 2,9873/litro, enquanto o anidro cedeu 0,17%, a R$ 3,5068/litro."
+    },
+    {
+      "tipo": "tabela",
+      "titulo": "Resumo da semana (04/12 a 11/12/2026)",
+      "colunas": [
+        "Indicador",
+        "Fechamento (11/12)",
+        "Var. dia",
+        "Var. semana",
+        "Fonte"
+      ],
+      "linhas": [
+        [
+          "Soja Paranaguá (PR)",
+          "R$ 166,59/sc 60 kg",
+          "-0,44%",
+          "+0,70%",
+          "CEPEA/ESALQ"
+        ],
+        [
+          "Soja Chicago (jan/27)",
+          "US$ 12,6425/bu",
+          "-0,61%",
+          "+0,50%",
+          "CBOT/CME"
+        ],
+        [
+          "Milho Campinas (SP)",
+          "R$ 66,36/sc 60 kg",
+          "-0,09%",
+          "-1,29%",
+          "CEPEA/ESALQ"
+        ],
+        [
+          "Milho Chicago (mar/27)",
+          "US$ 4,4400/bu",
+          "-0,56%",
+          "-3,53%",
+          "CBOT/CME"
+        ],
+        [
+          "Boi gordo (SP)",
+          "R$ 395,00/@",
+          "-0,34%",
+          "-0,63%",
+          "CEPEA/ESALQ"
+        ],
+        [
+          "Café arábica",
+          "R$ 1.656,52/sc 60 kg",
+          "-0,68%",
+          "+2,45%",
+          "CEPEA/ESALQ"
+        ],
+        [
+          "Café conilon",
+          "R$ 815,59/sc 60 kg",
+          "-1,43%",
+          "-6,42%",
+          "CEPEA/ESALQ"
+        ],
+        [
+          "Açúcar cristal (SP)",
+          "R$ 135,46/sc 50 kg",
+          "+0,32%",
+          "+0,99%",
+          "CEPEA/ESALQ"
+        ],
+        [
+          "Etanol hidratado (SP, semanal)",
+          "R$ 2,9873/litro",
+          "—",
+          "+0,57%",
+          "CEPEA/ESALQ"
+        ],
+        [
+          "Dólar PTAX (venda)",
+          "R$ 5,7407",
+          "+0,11%",
+          "+0,83%",
+          "Banco Central"
+        ]
+      ]
+    },
+    {
+      "tipo": "h2",
+      "texto": "Pontos de atenção para a próxima semana"
+    },
+    {
+      "tipo": "ul",
+      "itens": [
+        "Escoamento da carne bovina no mercado interno e impacto prático das sete novas habilitações chinesas nas escalas de abate.",
+        "Ritmo da comercialização antecipada de soja (40,3% da safra 2026/27) frente ao patamar do dólar acima de R$ 5,74.",
+        "Diferencial de preços entre café arábica e conilon após a abertura de 8,87 pontos percentuais no desempenho semanal entre os dois indicadores (+2,45% ante -6,42%)."
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "titulo": "Nota sobre a metodologia das variações",
+      "texto": "As variações semanais comparam o fechamento de sexta-feira (11/12/2026) com o fechamento da sexta-feira anterior (04/12/2026) nas séries históricas oficiais do AgroN. O etanol hidratado e o anidro possuem divulgação semanal pelo CEPEA/ESALQ."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "CEPEA/ESALQ",
+      "descricao": "Indicadores de soja (Paranaguá), milho (Campinas), boi gordo (SP), frango congelado (SP), suíno vivo (SP), café arábica, café conilon, açúcar cristal (SP) e etanol (SP)",
+      "data_ref": "2026-12-11",
+      "url": "https://www.cepea.org.br/br/indicador/soja.aspx",
+      "chave_repo": "soja"
+    },
+    {
+      "nome": "Banco Central do Brasil",
+      "descricao": "Dólar PTAX venda",
+      "data_ref": "2026-12-11",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
+      "chave_repo": "usd"
+    },
+    {
+      "nome": "CME Group / CBOT (via Notícias Agrícolas)",
+      "descricao": "Contratos futuros de soja (jan/27), óleo de soja (jan/27) e milho (mar/27)",
+      "data_ref": "2026-12-11",
+      "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-bolsa-de-chicago-cme-group",
+      "chave_repo": "cbot_soja"
+    },
+    {
+      "nome": "B3 (via Notícias Agrícolas)",
+      "descricao": "Boi gordo futuro (jan/27)",
+      "data_ref": "2026-12-11",
+      "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-b3-prego-regular",
+      "chave_repo": "fut_boi"
+    },
+    {
+      "nome": "IMEA, Sistema Famasul/DETEC, DERAL/DEB/SEAB-PR e Incaper",
+      "descricao": "Componentes estaduais do Indicador AgroN do boi gordo (ind44)",
+      "data_ref": "2026-12-11",
+      "url": "https://www.imea.com.br/imea-site/indicador-boi",
+      "chave_repo": null
+    },
+    {
+      "nome": "Canal Rural",
+      "descricao": "USDA mantém estimativa da safra brasileira de soja 2026/27 em 186 milhões de toneladas e vendas antecipadas em 40,3%",
+      "data_ref": "2026-12-12",
+      "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/usda-divulga-novas-projecoes-como-ficam-a-producao-e-a-comercializacao-da-soja-no-brasil/",
+      "chave_repo": null
+    },
+    {
+      "nome": "Globo Rural",
+      "descricao": "Habilitação de sete novas plantas brasileiras pela China (GACC) e cenário de preços do boi gordo em dezembro",
+      "data_ref": "2026-12-12",
+      "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/12/china-habilita-sete-novas-plantas-de-carnes-do-brasil-para-exportacao.ghtml",
+      "chave_repo": null
+    },
+    {
+      "nome": "Estadão Agro",
+      "descricao": "Total de 72 frigoríficos brasileiros habilitados para exportar carne bovina à China",
+      "data_ref": "2026-12-11",
+      "url": "https://www.estadao.com.br/economia/agronegocios/china-habilita-frigorificos-brasil-exportacao-carne-bovina/",
+      "chave_repo": null
+    }
+  ],
+  "notas_editoriais": "Indicadores semanais (etanol hidratado e anidro) não apresentam variação diária na tabela."
+}

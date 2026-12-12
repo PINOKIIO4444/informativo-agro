@@ -1,0 +1,49 @@
+{
+  "v": 1,
+  "updated": "2026-12-12T20:16-03:00",
+  "categorias": {
+    "graos": "Grãos",
+    "pecuaria": "Pecuária",
+    "cafe": "Café",
+    "leite": "Leite",
+    "suinos_aves": "Suínos e aves",
+    "cana": "Cana e bioenergia",
+    "horti": "Hortifrúti",
+    "insumos": "Insumos e custos",
+    "macro": "Mercado e política"
+  },
+  "items": [
+    {
+      "slug": "2026-12-12-balanco-semanal-soja-arabica-boi-conilon",
+      "arquivo": "artigos/2026-12-12-balanco-semanal-soja-arabica-boi-conilon.json",
+      "titulo": "Soja e café arábica fecham a semana em alta com câmbio; milho, boi e conilon recuam",
+      "subtitulo": "Entre 4 e 11 de dezembro, dólar PTAX subiu 0,83% e deu suporte à soja e ao açúcar, enquanto boi gordo e café conilon devolveram parte dos ganhos",
+      "resumo": "No fechamento de sexta-feira (11/12), a soja em Paranaguá acumulou alta semanal de 0,70% e o café arábica avançou 2,45%, apoiados pelo dólar PTAX a R$ 5,7407. Milho (-1,29%), boi gordo (-0,63%) e conilon (-6,42%) encerraram a semana em baixa.",
+      "categoria": "macro",
+      "tags": [
+        "balanco-semanal",
+        "soja",
+        "milho",
+        "boi-gordo",
+        "cafe",
+        "dolar"
+      ],
+      "publicado_em": "2026-12-12T20:16-03:00",
+      "data_ref_dados": "2026-12-11",
+      "tempo_leitura_min": 4,
+      "chaves_dados": [
+        "soja",
+        "milho",
+        "boi",
+        "cafe_arabica",
+        "cafe_conilon",
+        "acucar",
+        "etanol_hid",
+        "usd",
+        "cbot_soja",
+        "cbot_milho"
+      ],
+      "destaque": true
+    }
+  ]
+}
