@@ -1,12 +1,5 @@
 {
  "arquivos": {
-  "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/11/20261103-10-4a-semana-de-outubro_2026.pdf": {
-   "bytes": 147698,
-   "http": 200,
-   "obtido_em": "2026-11-18T23:55:29+00:00",
-   "path": "pdf/2026/11/20261103-10-4a-semana-de-outubro_2026.pdf",
-   "sha256": "57df1bf2671cf8677c20ff95b7771a27cf703e871eb7fc2c226c53980d978668"
-  },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/11/20261109-11-1a-semana-de-novembro_2026.pdf": {
    "bytes": 145915,
    "conferido_em": "2026-11-26T21:55:07+00:00",
@@ -33,7 +26,7 @@
   },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/11/20261127-11-4a-semana-de-novembro_2026.pdf": {
    "bytes": 211145,
-   "conferido_em": "2026-12-12T06:09:09+00:00",
+   "conferido_em": "2026-12-15T10:19:03+00:00",
    "http": 200,
    "obtido_em": "2026-11-27T21:38:10+00:00",
    "path": "pdf/2026/11/20261127-11-4a-semana-de-novembro_2026.pdf",
@@ -41,20 +34,27 @@
   },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/12/20261207-12-1a-semana-de-dezembro_2026.pdf": {
    "bytes": 136445,
-   "conferido_em": "2026-12-12T06:09:09+00:00",
+   "conferido_em": "2026-12-15T10:19:03+00:00",
    "http": 200,
    "obtido_em": "2026-12-08T02:34:36+00:00",
    "path": "pdf/2026/12/20261207-12-1a-semana-de-dezembro_2026.pdf",
    "sha256": "c02b8939da87ab0961db3cb63b4b9b8e583dc57037c9620318d2d1396d75b952"
+  },
+  "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/12/20261214-12-2a-semana-de-dezembro_2026.pdf": {
+   "bytes": 214514,
+   "http": 200,
+   "obtido_em": "2026-12-15T10:19:03+00:00",
+   "path": "pdf/2026/12/20261214-12-2a-semana-de-dezembro_2026.pdf",
+   "sha256": "12a7740a53e8114769df0a728046f4e723e87a9ad93b9e6ea07e0b697ab3bd6b"
   }
  },
  "fonte": "Emater-RO — Pesquisa Semanal de Preços (cópia sem alteração)",
  "lista": {
-  "bytes": 117877,
+  "bytes": 118053,
   "http": 200,
-  "obtido_em": "2026-12-12T06:09:09+00:00",
+  "obtido_em": "2026-12-15T10:19:03+00:00",
   "path": "lista.html",
-  "sha256": "c4176b5c902f8dacb59d41b38103ac0667c8bc277c509e20678c4d08985692f3",
+  "sha256": "1dc65ed71856de505143f06b834e35d9862fa71a41e59f938dae258dff6b92f8",
   "url": "http://www.emater.ro.gov.br/ematerro/pesquisa-de-preco/"
  }
 }
