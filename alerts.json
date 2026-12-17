@@ -1,5 +1,149 @@
 {
- "ref": "2026-12-16",
- "updated": "17/12/2026 08:27",
- "alerts": []
+ "ref": "2026-12-17",
+ "updated": "17/12/2026 19:47",
+ "alerts": [
+  {
+   "key": "cacau_pa",
+   "name": "Cacau",
+   "sub": "Pará · convencional",
+   "value": 16.0,
+   "unit": "R$/kg",
+   "dec": 2,
+   "chg_pct": 6.67,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "cacau_ba",
+   "name": "Cacau",
+   "sub": "Bahia · convencional",
+   "value": 250.0,
+   "unit": "R$/@",
+   "dec": 2,
+   "chg_pct": 5.49,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "cacau_es",
+   "name": "Cacau",
+   "sub": "Espírito Santo · convencional",
+   "value": 1075.0,
+   "unit": "R$/sc",
+   "dec": 2,
+   "chg_pct": 5.19,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "novilha_BA",
+   "name": "Novilha gorda",
+   "sub": "Bahia",
+   "value": 356.18,
+   "unit": "R$/@",
+   "dec": 2,
+   "chg_pct": -5.11,
+   "date": "2026-12-16",
+   "freq": "diária"
+  },
+  {
+   "key": "ice_suco",
+   "name": "Suco de laranja (FCOJ)",
+   "sub": "ICE Nova York · jan/27",
+   "value": 123.65,
+   "unit": "centavos de US$/lb",
+   "dec": 2,
+   "chg_pct": 4.57,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "cacau_ny",
+   "name": "Cacau",
+   "sub": "ICE Nova York · mar/27",
+   "value": 5398.0,
+   "unit": "US$/t",
+   "dec": 0,
+   "chg_pct": 3.91,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "cbot_oleo",
+   "name": "Óleo de soja",
+   "sub": "Chicago · jan/27",
+   "value": 0.5792,
+   "unit": "US$/libra-peso",
+   "dec": 4,
+   "chg_pct": 3.47,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "milheto_ba",
+   "name": "Milheto",
+   "sub": "Oeste da Bahia",
+   "value": 57.75,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": 3.12,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "vaca_BA",
+   "name": "Vaca gorda",
+   "sub": "Bahia",
+   "value": 346.75,
+   "unit": "R$/@",
+   "dec": 2,
+   "chg_pct": -2.93,
+   "date": "2026-12-16",
+   "freq": "diária"
+  },
+  {
+   "key": "vaca_SP",
+   "name": "Vaca gorda",
+   "sub": "São Paulo",
+   "value": 367.77,
+   "unit": "R$/@",
+   "dec": 2,
+   "chg_pct": 2.73,
+   "date": "2026-12-16",
+   "freq": "diária"
+  },
+  {
+   "key": "fut_cafe",
+   "name": "Café arábica futuro",
+   "sub": "B3 · mar/27",
+   "value": 347.0,
+   "unit": "US$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": 2.66,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "milho_deral_ivaipora",
+   "name": "Milho",
+   "sub": "Ivaiporã (PR)",
+   "value": 52.0,
+   "unit": "R$/sc 60 kg",
+   "dec": 2,
+   "chg_pct": -2.62,
+   "date": "2026-12-17",
+   "freq": "diária"
+  },
+  {
+   "key": "boi_BA",
+   "name": "Boi gordo BA",
+   "sub": "Bahia",
+   "value": 379.07,
+   "unit": "R$/@",
+   "dec": 2,
+   "chg_pct": -2.15,
+   "date": "2026-12-16",
+   "freq": "diária"
+  }
+ ]
 }
