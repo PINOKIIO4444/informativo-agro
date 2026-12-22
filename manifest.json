@@ -1,13 +1,5 @@
 {
  "arquivos": {
-  "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/11/20261109-11-1a-semana-de-novembro_2026.pdf": {
-   "bytes": 145915,
-   "conferido_em": "2026-11-26T21:55:07+00:00",
-   "http": 200,
-   "obtido_em": "2026-11-18T23:55:29+00:00",
-   "path": "pdf/2026/11/20261109-11-1a-semana-de-novembro_2026.pdf",
-   "sha256": "8f0b2cfc54194d8a7f6499c3dfafe6942b4ac3139bc76a16e5749353e72ef365"
-  },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/11/20261117-11-2a-semana-de-novembro_2026.pdf": {
    "bytes": 142429,
    "conferido_em": "2026-12-05T03:04:46+00:00",
@@ -34,7 +26,7 @@
   },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/12/20261207-12-1a-semana-de-dezembro_2026.pdf": {
    "bytes": 136445,
-   "conferido_em": "2026-12-22T02:51:57+00:00",
+   "conferido_em": "2026-12-22T19:38:00+00:00",
    "http": 200,
    "obtido_em": "2026-12-08T02:34:36+00:00",
    "path": "pdf/2026/12/20261207-12-1a-semana-de-dezembro_2026.pdf",
@@ -42,20 +34,27 @@
   },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/12/20261214-12-2a-semana-de-dezembro_2026.pdf": {
    "bytes": 214514,
-   "conferido_em": "2026-12-22T02:51:57+00:00",
+   "conferido_em": "2026-12-22T19:38:00+00:00",
    "http": 200,
    "obtido_em": "2026-12-15T10:19:03+00:00",
    "path": "pdf/2026/12/20261214-12-2a-semana-de-dezembro_2026.pdf",
    "sha256": "12a7740a53e8114769df0a728046f4e723e87a9ad93b9e6ea07e0b697ab3bd6b"
+  },
+  "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/12/20261222-12-3a-semana-de-dezembro_2026.pdf": {
+   "bytes": 160017,
+   "http": 200,
+   "obtido_em": "2026-12-22T19:38:00+00:00",
+   "path": "pdf/2026/12/20261222-12-3a-semana-de-dezembro_2026.pdf",
+   "sha256": "16ab09188fa340b4867e49f10c89699bcf878ea4f1324a3e72e981b9e754b863"
   }
  },
  "fonte": "Emater-RO — Pesquisa Semanal de Preços (cópia sem alteração)",
  "lista": {
-  "bytes": 116851,
+  "bytes": 117027,
   "http": 200,
-  "obtido_em": "2026-12-22T02:51:57+00:00",
+  "obtido_em": "2026-12-22T19:38:00+00:00",
   "path": "lista.html",
-  "sha256": "2166afb0bceace2e2e075647b1be09edcee0fa707c634687ba97bff58ffd59c1",
+  "sha256": "70a01dd9efa78d0335f2cd9f2ec9be31d0acf87fe072b446bee0b44d55cb7703",
   "url": "http://www.emater.ro.gov.br/ematerro/pesquisa-de-preco/"
  }
 }
