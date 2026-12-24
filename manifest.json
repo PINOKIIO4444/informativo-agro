@@ -26,7 +26,7 @@
   },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/12/20261207-12-1a-semana-de-dezembro_2026.pdf": {
    "bytes": 136445,
-   "conferido_em": "2026-12-24T01:54:02+00:00",
+   "conferido_em": "2026-12-24T19:14:33+00:00",
    "http": 200,
    "obtido_em": "2026-12-08T02:34:36+00:00",
    "path": "pdf/2026/12/20261207-12-1a-semana-de-dezembro_2026.pdf",
@@ -34,7 +34,7 @@
   },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/12/20261214-12-2a-semana-de-dezembro_2026.pdf": {
    "bytes": 214514,
-   "conferido_em": "2026-12-24T01:54:02+00:00",
+   "conferido_em": "2026-12-24T19:14:33+00:00",
    "http": 200,
    "obtido_em": "2026-12-15T10:19:03+00:00",
    "path": "pdf/2026/12/20261214-12-2a-semana-de-dezembro_2026.pdf",
@@ -42,7 +42,7 @@
   },
   "http://www.emater.ro.gov.br/ematerro/wp-content/uploads/2026/12/20261222-12-3a-semana-de-dezembro_2026.pdf": {
    "bytes": 160017,
-   "conferido_em": "2026-12-24T01:54:02+00:00",
+   "conferido_em": "2026-12-24T19:14:33+00:00",
    "http": 200,
    "obtido_em": "2026-12-22T19:38:00+00:00",
    "path": "pdf/2026/12/20261222-12-3a-semana-de-dezembro_2026.pdf",
@@ -53,7 +53,7 @@
  "lista": {
   "bytes": 118202,
   "http": 200,
-  "obtido_em": "2026-12-24T01:54:02+00:00",
+  "obtido_em": "2026-12-24T19:14:33+00:00",
   "path": "lista.html",
   "sha256": "9f4f3a964bacf1dd225a6d8eb41ae503317fbd5b716dbad43d68b20106c6fb05",
   "url": "http://www.emater.ro.gov.br/ematerro/pesquisa-de-preco/"
