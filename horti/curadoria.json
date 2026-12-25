@@ -284,7 +284,7 @@
   "variedade": "LONGA VIDA",
   "classificacao": "EXTRA A",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -300,7 +300,7 @@
   "variedade": "COMUM",
   "classificacao": "ESPECIAL",
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -316,7 +316,7 @@
   "variedade": "PERA",
   "classificacao": "NACIONAL",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -332,7 +332,7 @@
   "variedade": "COMUM",
   "classificacao": "EXTRA A",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -348,7 +348,7 @@
   "variedade": "CRESPA",
   "classificacao": "GRANDE",
   "repeticoes": 6,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -364,7 +364,7 @@
   "variedade": "PRATA",
   "classificacao": null,
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -380,7 +380,7 @@
   "variedade": "TAHITI",
   "classificacao": "GRAUDO",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -396,7 +396,7 @@
   "variedade": "FORMOSA",
   "classificacao": "MADURO",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -412,7 +412,7 @@
   "variedade": "VERDE",
   "classificacao": "EXTRA A",
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 8
  },
  {
@@ -716,7 +716,7 @@
   "variedade": "LONGA VIDA",
   "classificacao": "EXTRA A",
   "repeticoes": 4,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -732,7 +732,7 @@
   "variedade": "COMUM",
   "classificacao": "ESPECIAL",
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -748,7 +748,7 @@
   "variedade": "PERA",
   "classificacao": "NACIONAL",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -764,7 +764,7 @@
   "variedade": "COMUM",
   "classificacao": "EXTRA AA",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -780,7 +780,7 @@
   "variedade": "CRESPA",
   "classificacao": "MEDIO",
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -796,7 +796,7 @@
   "variedade": "PRATA",
   "classificacao": null,
   "repeticoes": 6,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -812,7 +812,7 @@
   "variedade": "TAHITI",
   "classificacao": "MEDIO",
   "repeticoes": 7,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -828,7 +828,7 @@
   "variedade": "FORMOSA",
   "classificacao": "MADURO",
   "repeticoes": 5,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -844,7 +844,7 @@
   "variedade": "VERDE",
   "classificacao": "EXTRA AA",
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1292,7 +1292,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1308,7 +1308,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1324,7 +1324,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1340,7 +1340,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1356,7 +1356,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1372,7 +1372,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1388,7 +1388,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1404,7 +1404,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1420,7 +1420,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1436,7 +1436,7 @@
   "variedade": null,
   "classificacao": "1",
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 3
  },
  {
@@ -1452,7 +1452,7 @@
   "variedade": null,
   "classificacao": "Extra A",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1468,7 +1468,7 @@
   "variedade": null,
   "classificacao": "Especial Lavada",
   "repeticoes": 4,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1484,7 +1484,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1500,7 +1500,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1516,7 +1516,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1532,7 +1532,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1548,7 +1548,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 6,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1564,7 +1564,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1580,7 +1580,7 @@
   "variedade": null,
   "classificacao": "Extra A",
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1596,7 +1596,7 @@
   "variedade": "EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1612,7 +1612,7 @@
   "variedade": "EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1628,7 +1628,7 @@
   "variedade": "NACIONAL",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1644,7 +1644,7 @@
   "variedade": "EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1660,7 +1660,7 @@
   "variedade": "LISA/CRESPA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1676,7 +1676,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1692,7 +1692,7 @@
   "variedade": "TAHITI GRAÚDO/EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1708,7 +1708,7 @@
   "variedade": "FORMOSA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1724,7 +1724,7 @@
   "variedade": "EXTRA",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 1
  },
  {
@@ -1884,7 +1884,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1900,7 +1900,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1916,7 +1916,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1932,7 +1932,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1948,7 +1948,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1964,7 +1964,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1980,7 +1980,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -1996,7 +1996,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 2,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -2012,7 +2012,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 2
  },
  {
@@ -2045,7 +2045,7 @@
   "data": "2026-12-24",
   "comum": 20.0,
   "max": 80.0,
-  "st": false,
+  "st": true,
   "dias": 3
  }
 ]
