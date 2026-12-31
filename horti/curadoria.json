@@ -28,7 +28,7 @@
   "variedade": "Longa Vida/Débora Extra",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -44,7 +44,7 @@
   "variedade": "Agatha Primeira",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -60,7 +60,7 @@
   "variedade": "Amarela Mineira",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -76,7 +76,7 @@
   "variedade": "Extra",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -92,7 +92,7 @@
   "variedade": "Crespa Extra / 18-24 UN",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -108,7 +108,7 @@
   "variedade": "Nanica-Extra",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -124,7 +124,7 @@
   "variedade": "Extra",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -140,7 +140,7 @@
   "variedade": "Formosa-Extra",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -156,7 +156,7 @@
   "variedade": "Longa Vida/Extra A",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -172,7 +172,7 @@
   "variedade": "Agatha Primeira",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -188,7 +188,7 @@
   "variedade": "Amarela Mineira",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -204,7 +204,7 @@
   "variedade": "Extra A",
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -220,7 +220,7 @@
   "variedade": "Crespa Primeira / Dz",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -236,7 +236,7 @@
   "variedade": "Nanica Climatizada 1ª",
   "classificacao": null,
   "repeticoes": 10,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -252,7 +252,7 @@
   "variedade": "Extra",
   "classificacao": null,
   "repeticoes": 3,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -268,7 +268,7 @@
   "variedade": "Formosa Extra",
   "classificacao": null,
   "repeticoes": 7,
-  "st": false,
+  "st": true,
   "dias": 10
  },
  {
@@ -1452,7 +1452,7 @@
   "variedade": null,
   "classificacao": "Extra A",
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1468,7 +1468,7 @@
   "variedade": null,
   "classificacao": "Especial Lavada",
   "repeticoes": 4,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1484,7 +1484,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 8,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1500,7 +1500,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1516,7 +1516,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1532,7 +1532,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1548,7 +1548,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 6,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1564,7 +1564,7 @@
   "variedade": null,
   "classificacao": null,
   "repeticoes": 1,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1580,7 +1580,7 @@
   "variedade": null,
   "classificacao": "Extra A",
   "repeticoes": 9,
-  "st": false,
+  "st": true,
   "dias": 9
  },
  {
@@ -1876,8 +1876,8 @@
   "id": "vitoria",
   "produto": "tomate",
   "serie": "ceasa-es-vitoria-grande-vitoria-tomate-longa-vida-extra-a-kg",
-  "data": "2026-12-30",
-  "comum": 5.38,
+  "data": "2026-12-31",
+  "comum": 6.4,
   "min": 8.0,
   "max": 9.67,
   "embalagem": "KG",
@@ -1892,8 +1892,8 @@
   "id": "vitoria",
   "produto": "batata",
   "serie": "ceasa-es-vitoria-grande-vitoria-batata-lisa-agatha-esp-kg",
-  "data": "2026-12-30",
-  "comum": 6.4,
+  "data": "2026-12-31",
+  "comum": 6.45,
   "min": 4.22,
   "max": 4.73,
   "embalagem": "KG",
@@ -1908,8 +1908,8 @@
   "id": "vitoria",
   "produto": "cebola",
   "serie": "ceasa-es-vitoria-grande-vitoria-cebola-amarela-c2-kg",
-  "data": "2026-12-30",
-  "comum": 5.92,
+  "data": "2026-12-31",
+  "comum": 5.94,
   "min": 6.18,
   "max": 6.39,
   "embalagem": "KG",
@@ -1924,8 +1924,8 @@
   "id": "vitoria",
   "produto": "cenoura",
   "serie": "ceasa-es-vitoria-grande-vitoria-cenoura-extra-a-kg",
-  "data": "2026-12-30",
-  "comum": 9.5,
+  "data": "2026-12-31",
+  "comum": 9.69,
   "min": 3.28,
   "max": 3.44,
   "embalagem": "KG",
@@ -1940,8 +1940,8 @@
   "id": "vitoria",
   "produto": "alface",
   "serie": "ceasa-es-vitoria-grande-vitoria-alface-crespa-kg",
-  "data": "2026-12-30",
-  "comum": 5.83,
+  "data": "2026-12-31",
+  "comum": 6.04,
   "min": 5.0,
   "max": 5.0,
   "embalagem": "KG",
@@ -1956,8 +1956,8 @@
   "id": "vitoria",
   "produto": "banana",
   "serie": "ceasa-es-vitoria-grande-vitoria-banana-prata-clim-ext-kg",
-  "data": "2026-12-30",
-  "comum": 5.0,
+  "data": "2026-12-31",
+  "comum": null,
   "min": 4.56,
   "max": 4.72,
   "embalagem": "KG",
@@ -1972,8 +1972,8 @@
   "id": "vitoria",
   "produto": "limao",
   "serie": "ceasa-es-vitoria-grande-vitoria-limao-tahiti-t-256-324-kg",
-  "data": "2026-12-30",
-  "comum": 5.33,
+  "data": "2026-12-31",
+  "comum": 4.67,
   "min": 10.0,
   "max": 10.42,
   "embalagem": "KG",
@@ -1988,8 +1988,8 @@
   "id": "vitoria",
   "produto": "mamao",
   "serie": "ceasa-es-vitoria-grande-vitoria-mamao-formosa-kg",
-  "data": "2026-12-30",
-  "comum": 6.0,
+  "data": "2026-12-31",
+  "comum": 5.0,
   "min": 5.5,
   "max": 5.5,
   "embalagem": "KG",
@@ -2004,8 +2004,8 @@
   "id": "vitoria",
   "produto": "pimentao",
   "serie": "ceasa-es-vitoria-grande-vitoria-pimentao-verde-extra-a-kg",
-  "data": "2026-12-30",
-  "comum": 6.0,
+  "data": "2026-12-31",
+  "comum": 6.39,
   "min": 4.86,
   "max": 5.42,
   "embalagem": "KG",
